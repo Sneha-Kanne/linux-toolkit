@@ -1,0 +1,3 @@
+      2 ERROR: Database connection failed
+      1 ERROR: Payment failed
+      1 ERROR: Login failed
