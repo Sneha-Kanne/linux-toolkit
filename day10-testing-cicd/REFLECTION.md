@@ -1,13 +1,5 @@
-# Day 9 Reflection
+# Day 10 Reflection
 
-I converted the Day 8 Task Manager API from an in-memory list to a database-backed application using Spring Data JPA and H2.
+I learned automated testing using JUnit 5, Mockito and MockMvc. I tested service methods and the REST controller. I also created a GitHub Actions workflow to automatically build and test the project on pushes and pull requests.
 
-I learned:
-- How JPA entities represent database tables.
-- How JpaRepository provides database operations.
-- How the service layer separates business logic from the controller.
-- How validation prevents empty task titles.
-- How exception handling returns appropriate HTTP error responses.
-- How file-based H2 storage preserves data after an application restart.
-
-I tested CRUD operations, status filtering, invalid input, missing task IDs, and database persistence. After restarting the application, the previously saved task was still available.
+All five tests passed locally, and the GitHub Actions workflow completed successfully.
