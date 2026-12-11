@@ -35,3 +35,12 @@ Used AI assistance for learning Java concepts, generating practice exercises and
 
 ## Reflection
 Practised Java fundamentals through small programs and built a Student Marks Manager. I want to improve my understanding of methods, arrays and object-oriented programming.
+
+
+## Code Review and Learning Checks
+
+I reviewed and tested the AI-assisted code rather than relying only on
+generated output. I checked that the average uses 3.0 to preserve decimal
+results, that marks outside 0–100 are rejected, and that grade boundaries
+are applied through the if/else conditions. I also tested multiple student
+entries.

@@ -1,5 +1,7 @@
 package com.example.taskmanager;
 
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.util.*;
 
@@ -7,7 +9,7 @@ import java.util.*;
 @RequestMapping("/api/tasks")
 public class TaskController {
 
-    private List<Task> tasks = new ArrayList<>();
+    private final List<Task> tasks = new ArrayList<>();
     private int nextId = 1;
 
     @GetMapping
@@ -16,35 +18,38 @@ public class TaskController {
     }
 
     @GetMapping("/{id}")
-    public Task getTask(@PathVariable int id) {
+    public ResponseEntity<Task> getTask(@PathVariable int id) {
         return tasks.stream()
                 .filter(task -> task.getId() == id)
                 .findFirst()
-                .orElse(null);
+                .map(ResponseEntity::ok)
+                .orElse(ResponseEntity.notFound().build());
     }
 
     @PostMapping
-    public Task addTask(@RequestBody Task task) {
+    public ResponseEntity<Task> addTask(@RequestBody Task task) {
         task.setId(nextId++);
         tasks.add(task);
-        return task;
+        return ResponseEntity.status(HttpStatus.CREATED).body(task);
     }
 
     @PutMapping("/{id}")
-    public Task updateTask(@PathVariable int id, @RequestBody Task updatedTask) {
+    public ResponseEntity<Task> updateTask(@PathVariable int id, @RequestBody Task updatedTask) {
         for (Task task : tasks) {
             if (task.getId() == id) {
                 task.setTitle(updatedTask.getTitle());
                 task.setCompleted(updatedTask.isCompleted());
-                return task;
+                return ResponseEntity.ok(task);
             }
         }
-        return null;
+        return ResponseEntity.notFound().build();
     }
 
     @DeleteMapping("/{id}")
-    public String deleteTask(@PathVariable int id) {
-        tasks.removeIf(task -> task.getId() == id);
-        return "Task deleted";
+    public ResponseEntity<Void> deleteTask(@PathVariable int id) {
+        boolean removed = tasks.removeIf(task -> task.getId() == id);
+        return removed
+                ? ResponseEntity.noContent().build()
+                : ResponseEntity.notFound().build();
     }
 }

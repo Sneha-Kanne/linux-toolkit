@@ -15,7 +15,7 @@ A client sends an HTTP request to a server. The server processes it and returns 
 | GET | /posts?userId=1 | 200 OK | Retrieved 10 posts belonging to user 1. |
 | POST | /posts | 201 Created | Created a sample post with ID 101. |
 | PATCH | /posts/1 | 200 OK | Updated the title while retaining the other fields. |
-| DELETE | /posts/11 | 200 OK | Received an empty JSON object as the response. |
+| DELETE | /posts/1 | 200 OK | Received an empty JSON object as the response. |
 
 ## 3. Understanding JSON
 

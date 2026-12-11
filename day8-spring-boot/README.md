@@ -27,3 +27,14 @@ A REST API built using Java and Spring Boot.
 Base URL: http://localhost:8080
 
 Data is stored in an in-memory list and resets when the application restarts.
+
+
+## HTTP Response Handling
+
+- GET returns 200 when the requested task exists.
+- POST returns 201 Created after adding a task.
+- PUT returns 200 when an existing task is updated.
+- DELETE returns 204 No Content after successful deletion.
+- Requests for missing task IDs return 404 Not Found.
+
+The task list is stored in memory and resets when the application restarts.

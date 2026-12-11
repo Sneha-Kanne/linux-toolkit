@@ -44,3 +44,14 @@ H2 console: `/h2-console`
 
 ## Testing
 Tested CRUD operations, status filtering, invalid input, missing task IDs, and persistence after restarting the application.
+
+
+## PostgreSQL Configuration
+
+H2 is the default local database. PostgreSQL can be selected using:
+- SPRING_DATASOURCE_URL
+- SPRING_DATASOURCE_USERNAME
+- SPRING_DATASOURCE_PASSWORD
+- SPRING_DATASOURCE_DRIVER_CLASS_NAME=org.postgresql.Driver
+
+The PostgreSQL JDBC driver is included in the Maven dependencies.
