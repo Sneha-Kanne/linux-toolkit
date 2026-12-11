@@ -22,5 +22,9 @@ This repository contains my practical work for Days 1–11 of the Future Makers 
 Screenshots for each day are organized in the `screenshots` directory.
 
 ## Day 11 Live Deployment
-https://fmh-taskmanager.onrender.com
+**Base URL:** https://fmh-taskmanager.onrender.com
+
+**API Endpoint:** https://fmh-taskmanager.onrender.com/api/tasks
+
+The API returns an empty array (`[]`) when no tasks have been created.
 
