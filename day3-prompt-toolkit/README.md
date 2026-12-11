@@ -199,7 +199,7 @@ Result: Correct.
 | Explains concepts in manageable steps | Yes |
 | Allows attempts before revealing answers | Yes |
 | Gives constructive feedback | Yes |
-| Encourages verification of facts | Yes |
+| Encourages verification of facts | Improve |
 | Protects privacy and supports honest learning | Yes |
 
 **Improvement made:**

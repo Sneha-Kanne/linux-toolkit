@@ -2,7 +2,7 @@
 set -euo pipefail
 
 LOG="${1:-app.log}"
-REPORT="error-report.txt"
+REPORT="$(dirname "$LOG")/error-report.txt"
 
 if [ ! -f "$LOG" ]; then
     echo "Log file not found: $LOG"

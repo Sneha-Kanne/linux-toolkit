@@ -8,9 +8,17 @@ import java.util.*;
 @RestController
 @RequestMapping("/api/tasks")
 public class TaskController {
-
     private final List<Task> tasks = new ArrayList<>();
-    private int nextId = 1;
+    private int nextId = 2;
+
+    public TaskController() {
+        tasks.add(new Task(1, "Learn Spring Boot", false));
+    }
+
+    @GetMapping("/hello")
+    public String hello() {
+        return "Hello API";
+    }
 
     @GetMapping
     public List<Task> getTasks() {

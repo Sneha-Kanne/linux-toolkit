@@ -9,7 +9,7 @@ Automated testing for the Spring Boot Task Manager API.
 - JUnit 5 for unit testing.
 - Mockito for service unit tests.
 - MockMvc for controller testing.
-- Four service tests and one controller test.
+- Four service tests and two controller tests, including a missing-task DELETE test.
 
 ## CI/CD
 GitHub Actions automatically runs Maven tests on every push and pull request.

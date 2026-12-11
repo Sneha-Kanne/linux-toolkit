@@ -14,7 +14,7 @@ A REST API built using Java and Spring Boot.
 
 | Method | Endpoint | Purpose |
 |---|---|---|
-| GET | /api/tasks | Get all tasks |
+| GET | /api/tasks/hello | Hello API response |\n| GET | /api/tasks/hello | Hello API response |\n| GET | /api/tasks/hello | Hello API response |\n| GET | /api/tasks | Get all tasks |
 | GET | /api/tasks/{id} | Get task by ID |
 | POST | /api/tasks | Create a task |
 | PUT | /api/tasks/{id} | Update a task |
