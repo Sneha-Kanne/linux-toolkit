@@ -1,0 +1,29 @@
+# Day 8 - Spring Boot Task Manager API
+
+## Overview
+A REST API built using Java and Spring Boot.
+
+## Technologies
+- Java
+- Spring Boot
+- Maven
+- REST API
+- JSON
+
+## Endpoints
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | /api/tasks | Get all tasks |
+| GET | /api/tasks/{id} | Get task by ID |
+| POST | /api/tasks | Create a task |
+| PUT | /api/tasks/{id} | Update a task |
+| DELETE | /api/tasks/{id} | Delete a task |
+
+## Run the application
+
+./mvnw spring-boot:run
+
+Base URL: http://localhost:8080
+
+Data is stored in an in-memory list and resets when the application restarts.
