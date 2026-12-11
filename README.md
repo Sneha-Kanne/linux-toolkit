@@ -23,3 +23,16 @@ Screenshots for each day are organized in the `screenshots` directory.
 
 ## Day 11 Live Deployment
 https://fmh-taskmanager.onrender.com
+
+## Consolidated Day 1 Repositories
+
+The original repositories and their files are included under
+`day1-git-github/original-repositories/`:
+
+- `15-day-tech-streak`
+- `Sneha-Kanne`
+- `first-contributions`
+- `git-practice`
+- `sneha-kanne.github.io`
+
+This keeps the Day 1 Git and GitHub work together with the remaining FMH activities.
