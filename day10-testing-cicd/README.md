@@ -18,4 +18,4 @@ GitHub Actions automatically runs Maven tests on every push and pull request.
 `./mvnw test`
 
 ## Result
-All five tests passed locally and the GitHub Actions workflow succeeded.
+All six tests passed locally and the GitHub Actions workflow succeeded.
